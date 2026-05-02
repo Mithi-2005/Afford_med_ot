@@ -1,0 +1,765 @@
+{
+  "generatedAt": "2026-05-02T06:45:20.897Z",
+  "source": {
+    "depots": "api",
+    "vehicles": "api"
+  },
+  "rejectedVehicles": [],
+  "schedules": [
+    {
+      "depotId": 1,
+      "mechanicHours": 60,
+      "taskCount": 21,
+      "totalDuration": 60,
+      "unusedHours": 0,
+      "totalImpact": 115,
+      "selectedTasks": [
+        {
+          "TaskID": "72a95b2a-7378-437f-bbeb-598bb861a455",
+          "Duration": 2,
+          "Impact": 3
+        },
+        {
+          "TaskID": "87a56807-525b-49b4-ad90-8513e4e6de11",
+          "Duration": 2,
+          "Impact": 6
+        },
+        {
+          "TaskID": "db9b53a3-4635-4e5f-a618-5774a286144e",
+          "Duration": 1,
+          "Impact": 2
+        },
+        {
+          "TaskID": "58a2e029-958b-4a10-bd4a-dbcf5eb53132",
+          "Duration": 1,
+          "Impact": 9
+        },
+        {
+          "TaskID": "6072ef95-ad67-432f-acdd-63b6c126ece2",
+          "Duration": 2,
+          "Impact": 1
+        },
+        {
+          "TaskID": "c6fceac6-562d-4192-9c6d-8cf0a75a7322",
+          "Duration": 6,
+          "Impact": 5
+        },
+        {
+          "TaskID": "a963aa9b-7bff-4dc1-b7a4-2ac0c73cf630",
+          "Duration": 1,
+          "Impact": 4
+        },
+        {
+          "TaskID": "c7ff27fb-964d-469e-a16c-12b099cb0539",
+          "Duration": 1,
+          "Impact": 6
+        },
+        {
+          "TaskID": "87c0cee2-f4b7-4892-8835-69b5fb9b6c21",
+          "Duration": 1,
+          "Impact": 10
+        },
+        {
+          "TaskID": "e3fd7ab6-602b-4142-ae51-599f47cdf28c",
+          "Duration": 1,
+          "Impact": 3
+        },
+        {
+          "TaskID": "60c81089-0ec4-4a83-b822-f037e650442a",
+          "Duration": 3,
+          "Impact": 6
+        },
+        {
+          "TaskID": "4104790f-1dee-40b5-b767-4c9608af27f9",
+          "Duration": 8,
+          "Impact": 7
+        },
+        {
+          "TaskID": "e4bc03e4-d372-46fb-bace-c794e2a6ae2a",
+          "Duration": 1,
+          "Impact": 7
+        },
+        {
+          "TaskID": "1ea01425-6c37-41b6-bb02-0e816707f9c0",
+          "Duration": 7,
+          "Impact": 9
+        },
+        {
+          "TaskID": "5e93b80f-164a-45a4-8f5c-0c6bdda1f931",
+          "Duration": 8,
+          "Impact": 6
+        },
+        {
+          "TaskID": "d3af8fae-e7e7-43fe-a8ad-3743df71f9ef",
+          "Duration": 1,
+          "Impact": 7
+        },
+        {
+          "TaskID": "5cdd2d2e-67ff-4831-8167-4a091300cbf7",
+          "Duration": 3,
+          "Impact": 4
+        },
+        {
+          "TaskID": "ad6a462c-cee1-4594-a7cb-06c0984321aa",
+          "Duration": 3,
+          "Impact": 9
+        },
+        {
+          "TaskID": "3a67f7a9-2ae1-472e-847b-9cbeddefbbd7",
+          "Duration": 1,
+          "Impact": 3
+        },
+        {
+          "TaskID": "fb911cf9-5b59-40c1-8f77-1918c8aa95fb",
+          "Duration": 4,
+          "Impact": 4
+        },
+        {
+          "TaskID": "b9db3b22-d82f-4c0f-949e-a5df0e366117",
+          "Duration": 3,
+          "Impact": 4
+        }
+      ]
+    },
+    {
+      "depotId": 2,
+      "mechanicHours": 135,
+      "taskCount": 31,
+      "totalDuration": 120,
+      "unusedHours": 15,
+      "totalImpact": 137,
+      "selectedTasks": [
+        {
+          "TaskID": "72a95b2a-7378-437f-bbeb-598bb861a455",
+          "Duration": 2,
+          "Impact": 3
+        },
+        {
+          "TaskID": "6d467074-f370-42d9-a805-cada4ac5dc7f",
+          "Duration": 5,
+          "Impact": 2
+        },
+        {
+          "TaskID": "87a56807-525b-49b4-ad90-8513e4e6de11",
+          "Duration": 2,
+          "Impact": 6
+        },
+        {
+          "TaskID": "db9b53a3-4635-4e5f-a618-5774a286144e",
+          "Duration": 1,
+          "Impact": 2
+        },
+        {
+          "TaskID": "58a2e029-958b-4a10-bd4a-dbcf5eb53132",
+          "Duration": 1,
+          "Impact": 9
+        },
+        {
+          "TaskID": "6072ef95-ad67-432f-acdd-63b6c126ece2",
+          "Duration": 2,
+          "Impact": 1
+        },
+        {
+          "TaskID": "c6fceac6-562d-4192-9c6d-8cf0a75a7322",
+          "Duration": 6,
+          "Impact": 5
+        },
+        {
+          "TaskID": "8db58937-6438-4a3f-a339-ae78b20e17fb",
+          "Duration": 8,
+          "Impact": 2
+        },
+        {
+          "TaskID": "e94cfe04-89c4-4f22-a3ac-56b79ca1683b",
+          "Duration": 7,
+          "Impact": 2
+        },
+        {
+          "TaskID": "a963aa9b-7bff-4dc1-b7a4-2ac0c73cf630",
+          "Duration": 1,
+          "Impact": 4
+        },
+        {
+          "TaskID": "e28084fc-2188-49fb-9baa-0bcb2fac76f1",
+          "Duration": 7,
+          "Impact": 2
+        },
+        {
+          "TaskID": "c7ff27fb-964d-469e-a16c-12b099cb0539",
+          "Duration": 1,
+          "Impact": 6
+        },
+        {
+          "TaskID": "87c0cee2-f4b7-4892-8835-69b5fb9b6c21",
+          "Duration": 1,
+          "Impact": 10
+        },
+        {
+          "TaskID": "e3fd7ab6-602b-4142-ae51-599f47cdf28c",
+          "Duration": 1,
+          "Impact": 3
+        },
+        {
+          "TaskID": "43ab5bd9-6665-4920-9834-55b5c95c8ed5",
+          "Duration": 6,
+          "Impact": 1
+        },
+        {
+          "TaskID": "bab5c437-5a04-4d7f-8a78-82a20df0e77c",
+          "Duration": 5,
+          "Impact": 3
+        },
+        {
+          "TaskID": "60c81089-0ec4-4a83-b822-f037e650442a",
+          "Duration": 3,
+          "Impact": 6
+        },
+        {
+          "TaskID": "4104790f-1dee-40b5-b767-4c9608af27f9",
+          "Duration": 8,
+          "Impact": 7
+        },
+        {
+          "TaskID": "e4bc03e4-d372-46fb-bace-c794e2a6ae2a",
+          "Duration": 1,
+          "Impact": 7
+        },
+        {
+          "TaskID": "1ea01425-6c37-41b6-bb02-0e816707f9c0",
+          "Duration": 7,
+          "Impact": 9
+        },
+        {
+          "TaskID": "5e93b80f-164a-45a4-8f5c-0c6bdda1f931",
+          "Duration": 8,
+          "Impact": 6
+        },
+        {
+          "TaskID": "007871ba-0527-4f2e-8f1d-547b9ce99f31",
+          "Duration": 4,
+          "Impact": 1
+        },
+        {
+          "TaskID": "d3af8fae-e7e7-43fe-a8ad-3743df71f9ef",
+          "Duration": 1,
+          "Impact": 7
+        },
+        {
+          "TaskID": "5cdd2d2e-67ff-4831-8167-4a091300cbf7",
+          "Duration": 3,
+          "Impact": 4
+        },
+        {
+          "TaskID": "ad6a462c-cee1-4594-a7cb-06c0984321aa",
+          "Duration": 3,
+          "Impact": 9
+        },
+        {
+          "TaskID": "3a67f7a9-2ae1-472e-847b-9cbeddefbbd7",
+          "Duration": 1,
+          "Impact": 3
+        },
+        {
+          "TaskID": "fb911cf9-5b59-40c1-8f77-1918c8aa95fb",
+          "Duration": 4,
+          "Impact": 4
+        },
+        {
+          "TaskID": "998a7e9b-c74c-46c2-86b5-2fb43c72037b",
+          "Duration": 6,
+          "Impact": 3
+        },
+        {
+          "TaskID": "b9db3b22-d82f-4c0f-949e-a5df0e366117",
+          "Duration": 3,
+          "Impact": 4
+        },
+        {
+          "TaskID": "d0d60008-cb9f-4744-ab05-8b57f8193e98",
+          "Duration": 5,
+          "Impact": 2
+        },
+        {
+          "TaskID": "39fe18cf-4980-4b52-bc01-639bb1ae0472",
+          "Duration": 7,
+          "Impact": 4
+        }
+      ]
+    },
+    {
+      "depotId": 3,
+      "mechanicHours": 188,
+      "taskCount": 31,
+      "totalDuration": 120,
+      "unusedHours": 68,
+      "totalImpact": 137,
+      "selectedTasks": [
+        {
+          "TaskID": "72a95b2a-7378-437f-bbeb-598bb861a455",
+          "Duration": 2,
+          "Impact": 3
+        },
+        {
+          "TaskID": "6d467074-f370-42d9-a805-cada4ac5dc7f",
+          "Duration": 5,
+          "Impact": 2
+        },
+        {
+          "TaskID": "87a56807-525b-49b4-ad90-8513e4e6de11",
+          "Duration": 2,
+          "Impact": 6
+        },
+        {
+          "TaskID": "db9b53a3-4635-4e5f-a618-5774a286144e",
+          "Duration": 1,
+          "Impact": 2
+        },
+        {
+          "TaskID": "58a2e029-958b-4a10-bd4a-dbcf5eb53132",
+          "Duration": 1,
+          "Impact": 9
+        },
+        {
+          "TaskID": "6072ef95-ad67-432f-acdd-63b6c126ece2",
+          "Duration": 2,
+          "Impact": 1
+        },
+        {
+          "TaskID": "c6fceac6-562d-4192-9c6d-8cf0a75a7322",
+          "Duration": 6,
+          "Impact": 5
+        },
+        {
+          "TaskID": "8db58937-6438-4a3f-a339-ae78b20e17fb",
+          "Duration": 8,
+          "Impact": 2
+        },
+        {
+          "TaskID": "e94cfe04-89c4-4f22-a3ac-56b79ca1683b",
+          "Duration": 7,
+          "Impact": 2
+        },
+        {
+          "TaskID": "a963aa9b-7bff-4dc1-b7a4-2ac0c73cf630",
+          "Duration": 1,
+          "Impact": 4
+        },
+        {
+          "TaskID": "e28084fc-2188-49fb-9baa-0bcb2fac76f1",
+          "Duration": 7,
+          "Impact": 2
+        },
+        {
+          "TaskID": "c7ff27fb-964d-469e-a16c-12b099cb0539",
+          "Duration": 1,
+          "Impact": 6
+        },
+        {
+          "TaskID": "87c0cee2-f4b7-4892-8835-69b5fb9b6c21",
+          "Duration": 1,
+          "Impact": 10
+        },
+        {
+          "TaskID": "e3fd7ab6-602b-4142-ae51-599f47cdf28c",
+          "Duration": 1,
+          "Impact": 3
+        },
+        {
+          "TaskID": "43ab5bd9-6665-4920-9834-55b5c95c8ed5",
+          "Duration": 6,
+          "Impact": 1
+        },
+        {
+          "TaskID": "bab5c437-5a04-4d7f-8a78-82a20df0e77c",
+          "Duration": 5,
+          "Impact": 3
+        },
+        {
+          "TaskID": "60c81089-0ec4-4a83-b822-f037e650442a",
+          "Duration": 3,
+          "Impact": 6
+        },
+        {
+          "TaskID": "4104790f-1dee-40b5-b767-4c9608af27f9",
+          "Duration": 8,
+          "Impact": 7
+        },
+        {
+          "TaskID": "e4bc03e4-d372-46fb-bace-c794e2a6ae2a",
+          "Duration": 1,
+          "Impact": 7
+        },
+        {
+          "TaskID": "1ea01425-6c37-41b6-bb02-0e816707f9c0",
+          "Duration": 7,
+          "Impact": 9
+        },
+        {
+          "TaskID": "5e93b80f-164a-45a4-8f5c-0c6bdda1f931",
+          "Duration": 8,
+          "Impact": 6
+        },
+        {
+          "TaskID": "007871ba-0527-4f2e-8f1d-547b9ce99f31",
+          "Duration": 4,
+          "Impact": 1
+        },
+        {
+          "TaskID": "d3af8fae-e7e7-43fe-a8ad-3743df71f9ef",
+          "Duration": 1,
+          "Impact": 7
+        },
+        {
+          "TaskID": "5cdd2d2e-67ff-4831-8167-4a091300cbf7",
+          "Duration": 3,
+          "Impact": 4
+        },
+        {
+          "TaskID": "ad6a462c-cee1-4594-a7cb-06c0984321aa",
+          "Duration": 3,
+          "Impact": 9
+        },
+        {
+          "TaskID": "3a67f7a9-2ae1-472e-847b-9cbeddefbbd7",
+          "Duration": 1,
+          "Impact": 3
+        },
+        {
+          "TaskID": "fb911cf9-5b59-40c1-8f77-1918c8aa95fb",
+          "Duration": 4,
+          "Impact": 4
+        },
+        {
+          "TaskID": "998a7e9b-c74c-46c2-86b5-2fb43c72037b",
+          "Duration": 6,
+          "Impact": 3
+        },
+        {
+          "TaskID": "b9db3b22-d82f-4c0f-949e-a5df0e366117",
+          "Duration": 3,
+          "Impact": 4
+        },
+        {
+          "TaskID": "d0d60008-cb9f-4744-ab05-8b57f8193e98",
+          "Duration": 5,
+          "Impact": 2
+        },
+        {
+          "TaskID": "39fe18cf-4980-4b52-bc01-639bb1ae0472",
+          "Duration": 7,
+          "Impact": 4
+        }
+      ]
+    },
+    {
+      "depotId": 4,
+      "mechanicHours": 97,
+      "taskCount": 27,
+      "totalDuration": 97,
+      "unusedHours": 0,
+      "totalImpact": 131,
+      "selectedTasks": [
+        {
+          "TaskID": "72a95b2a-7378-437f-bbeb-598bb861a455",
+          "Duration": 2,
+          "Impact": 3
+        },
+        {
+          "TaskID": "6d467074-f370-42d9-a805-cada4ac5dc7f",
+          "Duration": 5,
+          "Impact": 2
+        },
+        {
+          "TaskID": "87a56807-525b-49b4-ad90-8513e4e6de11",
+          "Duration": 2,
+          "Impact": 6
+        },
+        {
+          "TaskID": "db9b53a3-4635-4e5f-a618-5774a286144e",
+          "Duration": 1,
+          "Impact": 2
+        },
+        {
+          "TaskID": "58a2e029-958b-4a10-bd4a-dbcf5eb53132",
+          "Duration": 1,
+          "Impact": 9
+        },
+        {
+          "TaskID": "6072ef95-ad67-432f-acdd-63b6c126ece2",
+          "Duration": 2,
+          "Impact": 1
+        },
+        {
+          "TaskID": "c6fceac6-562d-4192-9c6d-8cf0a75a7322",
+          "Duration": 6,
+          "Impact": 5
+        },
+        {
+          "TaskID": "e94cfe04-89c4-4f22-a3ac-56b79ca1683b",
+          "Duration": 7,
+          "Impact": 2
+        },
+        {
+          "TaskID": "a963aa9b-7bff-4dc1-b7a4-2ac0c73cf630",
+          "Duration": 1,
+          "Impact": 4
+        },
+        {
+          "TaskID": "e28084fc-2188-49fb-9baa-0bcb2fac76f1",
+          "Duration": 7,
+          "Impact": 2
+        },
+        {
+          "TaskID": "c7ff27fb-964d-469e-a16c-12b099cb0539",
+          "Duration": 1,
+          "Impact": 6
+        },
+        {
+          "TaskID": "87c0cee2-f4b7-4892-8835-69b5fb9b6c21",
+          "Duration": 1,
+          "Impact": 10
+        },
+        {
+          "TaskID": "e3fd7ab6-602b-4142-ae51-599f47cdf28c",
+          "Duration": 1,
+          "Impact": 3
+        },
+        {
+          "TaskID": "bab5c437-5a04-4d7f-8a78-82a20df0e77c",
+          "Duration": 5,
+          "Impact": 3
+        },
+        {
+          "TaskID": "60c81089-0ec4-4a83-b822-f037e650442a",
+          "Duration": 3,
+          "Impact": 6
+        },
+        {
+          "TaskID": "4104790f-1dee-40b5-b767-4c9608af27f9",
+          "Duration": 8,
+          "Impact": 7
+        },
+        {
+          "TaskID": "e4bc03e4-d372-46fb-bace-c794e2a6ae2a",
+          "Duration": 1,
+          "Impact": 7
+        },
+        {
+          "TaskID": "1ea01425-6c37-41b6-bb02-0e816707f9c0",
+          "Duration": 7,
+          "Impact": 9
+        },
+        {
+          "TaskID": "5e93b80f-164a-45a4-8f5c-0c6bdda1f931",
+          "Duration": 8,
+          "Impact": 6
+        },
+        {
+          "TaskID": "d3af8fae-e7e7-43fe-a8ad-3743df71f9ef",
+          "Duration": 1,
+          "Impact": 7
+        },
+        {
+          "TaskID": "5cdd2d2e-67ff-4831-8167-4a091300cbf7",
+          "Duration": 3,
+          "Impact": 4
+        },
+        {
+          "TaskID": "ad6a462c-cee1-4594-a7cb-06c0984321aa",
+          "Duration": 3,
+          "Impact": 9
+        },
+        {
+          "TaskID": "3a67f7a9-2ae1-472e-847b-9cbeddefbbd7",
+          "Duration": 1,
+          "Impact": 3
+        },
+        {
+          "TaskID": "fb911cf9-5b59-40c1-8f77-1918c8aa95fb",
+          "Duration": 4,
+          "Impact": 4
+        },
+        {
+          "TaskID": "998a7e9b-c74c-46c2-86b5-2fb43c72037b",
+          "Duration": 6,
+          "Impact": 3
+        },
+        {
+          "TaskID": "b9db3b22-d82f-4c0f-949e-a5df0e366117",
+          "Duration": 3,
+          "Impact": 4
+        },
+        {
+          "TaskID": "39fe18cf-4980-4b52-bc01-639bb1ae0472",
+          "Duration": 7,
+          "Impact": 4
+        }
+      ]
+    },
+    {
+      "depotId": 5,
+      "mechanicHours": 164,
+      "taskCount": 31,
+      "totalDuration": 120,
+      "unusedHours": 44,
+      "totalImpact": 137,
+      "selectedTasks": [
+        {
+          "TaskID": "72a95b2a-7378-437f-bbeb-598bb861a455",
+          "Duration": 2,
+          "Impact": 3
+        },
+        {
+          "TaskID": "6d467074-f370-42d9-a805-cada4ac5dc7f",
+          "Duration": 5,
+          "Impact": 2
+        },
+        {
+          "TaskID": "87a56807-525b-49b4-ad90-8513e4e6de11",
+          "Duration": 2,
+          "Impact": 6
+        },
+        {
+          "TaskID": "db9b53a3-4635-4e5f-a618-5774a286144e",
+          "Duration": 1,
+          "Impact": 2
+        },
+        {
+          "TaskID": "58a2e029-958b-4a10-bd4a-dbcf5eb53132",
+          "Duration": 1,
+          "Impact": 9
+        },
+        {
+          "TaskID": "6072ef95-ad67-432f-acdd-63b6c126ece2",
+          "Duration": 2,
+          "Impact": 1
+        },
+        {
+          "TaskID": "c6fceac6-562d-4192-9c6d-8cf0a75a7322",
+          "Duration": 6,
+          "Impact": 5
+        },
+        {
+          "TaskID": "8db58937-6438-4a3f-a339-ae78b20e17fb",
+          "Duration": 8,
+          "Impact": 2
+        },
+        {
+          "TaskID": "e94cfe04-89c4-4f22-a3ac-56b79ca1683b",
+          "Duration": 7,
+          "Impact": 2
+        },
+        {
+          "TaskID": "a963aa9b-7bff-4dc1-b7a4-2ac0c73cf630",
+          "Duration": 1,
+          "Impact": 4
+        },
+        {
+          "TaskID": "e28084fc-2188-49fb-9baa-0bcb2fac76f1",
+          "Duration": 7,
+          "Impact": 2
+        },
+        {
+          "TaskID": "c7ff27fb-964d-469e-a16c-12b099cb0539",
+          "Duration": 1,
+          "Impact": 6
+        },
+        {
+          "TaskID": "87c0cee2-f4b7-4892-8835-69b5fb9b6c21",
+          "Duration": 1,
+          "Impact": 10
+        },
+        {
+          "TaskID": "e3fd7ab6-602b-4142-ae51-599f47cdf28c",
+          "Duration": 1,
+          "Impact": 3
+        },
+        {
+          "TaskID": "43ab5bd9-6665-4920-9834-55b5c95c8ed5",
+          "Duration": 6,
+          "Impact": 1
+        },
+        {
+          "TaskID": "bab5c437-5a04-4d7f-8a78-82a20df0e77c",
+          "Duration": 5,
+          "Impact": 3
+        },
+        {
+          "TaskID": "60c81089-0ec4-4a83-b822-f037e650442a",
+          "Duration": 3,
+          "Impact": 6
+        },
+        {
+          "TaskID": "4104790f-1dee-40b5-b767-4c9608af27f9",
+          "Duration": 8,
+          "Impact": 7
+        },
+        {
+          "TaskID": "e4bc03e4-d372-46fb-bace-c794e2a6ae2a",
+          "Duration": 1,
+          "Impact": 7
+        },
+        {
+          "TaskID": "1ea01425-6c37-41b6-bb02-0e816707f9c0",
+          "Duration": 7,
+          "Impact": 9
+        },
+        {
+          "TaskID": "5e93b80f-164a-45a4-8f5c-0c6bdda1f931",
+          "Duration": 8,
+          "Impact": 6
+        },
+        {
+          "TaskID": "007871ba-0527-4f2e-8f1d-547b9ce99f31",
+          "Duration": 4,
+          "Impact": 1
+        },
+        {
+          "TaskID": "d3af8fae-e7e7-43fe-a8ad-3743df71f9ef",
+          "Duration": 1,
+          "Impact": 7
+        },
+        {
+          "TaskID": "5cdd2d2e-67ff-4831-8167-4a091300cbf7",
+          "Duration": 3,
+          "Impact": 4
+        },
+        {
+          "TaskID": "ad6a462c-cee1-4594-a7cb-06c0984321aa",
+          "Duration": 3,
+          "Impact": 9
+        },
+        {
+          "TaskID": "3a67f7a9-2ae1-472e-847b-9cbeddefbbd7",
+          "Duration": 1,
+          "Impact": 3
+        },
+        {
+          "TaskID": "fb911cf9-5b59-40c1-8f77-1918c8aa95fb",
+          "Duration": 4,
+          "Impact": 4
+        },
+        {
+          "TaskID": "998a7e9b-c74c-46c2-86b5-2fb43c72037b",
+          "Duration": 6,
+          "Impact": 3
+        },
+        {
+          "TaskID": "b9db3b22-d82f-4c0f-949e-a5df0e366117",
+          "Duration": 3,
+          "Impact": 4
+        },
+        {
+          "TaskID": "d0d60008-cb9f-4744-ab05-8b57f8193e98",
+          "Duration": 5,
+          "Impact": 2
+        },
+        {
+          "TaskID": "39fe18cf-4980-4b52-bc01-639bb1ae0472",
+          "Duration": 7,
+          "Impact": 4
+        }
+      ]
+    }
+  ]
+}

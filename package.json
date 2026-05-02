@@ -1,0 +1,12 @@
+{
+  "name": "ap23110011300",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Backend evaluation submission in Node.js",
+  "scripts": {
+    "start": "node notification_app_be/index.js",
+    "vehicle-scheduling": "node vehicle_maintence_scheduler/index.js",
+    "priority-inbox": "node notification_app_be/scripts/fetch-priority-output.js",
+    "run-all": "node vehicle_maintence_scheduler/index.js && node notification_app_be/scripts/fetch-priority-output.js"
+  }
+}
